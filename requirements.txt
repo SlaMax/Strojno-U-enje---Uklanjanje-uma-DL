@@ -1,0 +1,9 @@
+torch>=2.0
+ torchaudio>=2.0
+ numpy
+ librosa
+ soundfile
+ pystoi
+ pesq
+ matplotlib
+ tqdm
